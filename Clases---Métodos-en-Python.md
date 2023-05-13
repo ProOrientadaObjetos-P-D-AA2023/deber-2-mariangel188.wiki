@@ -9,3 +9,6 @@
 
 * **Los métodos** pueden acceder a los atributos de la clase y realizar operaciones sobre ellos, y se definen dentro de una clase igual que las funciones, pero siempre tienen como un primer parámetro el objeto al cual se le aplicara el método. Su objetivo dentro de las clases y los objetos es ejecutar las actividades que tiene encargada la clase a la que pertenece.
 
+**Fuentes bibliográficas:**
+* KeepCoding, R. (2022, diciembre 1). ¿Cómo funcionan las clases y objetos en Python? KeepCoding Bootcamps. Recuperado de https://keepcoding.io/blog/como-funcionan-las-clases-y-objetos-en-python/
+* Londoño, P. (2023, abril 26). Qué son las clases en Python, para qué sirven y cómo funcionan. Hubspot.es.Recuperado de https://blog.hubspot.es/website/clases-python
